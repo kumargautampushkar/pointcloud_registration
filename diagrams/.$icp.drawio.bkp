@@ -1,0 +1,128 @@
+<mxfile host="Electron" pages="2">
+  <diagram name="Page-1" id="wcdul6QZmnzznoumxaG7">
+    <mxGraphModel dx="1362" dy="956" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="n7GqeQVvyZnlLH6WFwAp-2" parent="1" style="shape=ext;double=1;rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="770" width="490" x="130" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="1aKh_xJxwndqi97yfnBL-12" edge="1" parent="1" source="1aKh_xJxwndqi97yfnBL-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="1aKh_xJxwndqi97yfnBL-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1aKh_xJxwndqi97yfnBL-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffcd28;strokeColor=#d79b00;gradientColor=#ffa500;" value="Given Input:&lt;div&gt;Y: {y1,y2 , . ...yn}&lt;/div&gt;&lt;div&gt;X: {x1, x2, ....xn}&lt;br&gt;C:{(i,j,p)}&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="305" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="1aKh_xJxwndqi97yfnBL-14" edge="1" parent="1" source="1aKh_xJxwndqi97yfnBL-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="1aKh_xJxwndqi97yfnBL-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1aKh_xJxwndqi97yfnBL-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Compute Means&lt;div&gt;&lt;br&gt;y&lt;sub&gt;0&lt;/sub&gt;= sum(y&lt;sub&gt;n&lt;/sub&gt;,p&lt;sub&gt;n&lt;/sub&gt;)/n&lt;/div&gt;&lt;div&gt;&lt;div&gt;x&lt;sub&gt;0&lt;/sub&gt;= sum(x&lt;sub&gt;n&lt;/sub&gt;,p&lt;sub&gt;n&lt;/sub&gt;)/n&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="140" x="295" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="1aKh_xJxwndqi97yfnBL-15" edge="1" parent="1" source="1aKh_xJxwndqi97yfnBL-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="1aKh_xJxwndqi97yfnBL-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1aKh_xJxwndqi97yfnBL-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Compute Mean Reduced Coordinates&lt;div&gt;&lt;br&gt;a&lt;span style=&quot;font-size: 10px;&quot;&gt;&lt;sub&gt;n&lt;/sub&gt;&lt;/span&gt;= y&lt;sub&gt;n&lt;/sub&gt;-&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;y&lt;span style=&quot;font-size: 10px;&quot;&gt;&lt;sub&gt;0&lt;/sub&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&quot;font-size: 6.94444px; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;b&lt;sub&gt;n&lt;/sub&gt; = x&lt;sub&gt;n&lt;/sub&gt;-x&lt;sub&gt;0&lt;/sub&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="140" x="295" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="1aKh_xJxwndqi97yfnBL-16" edge="1" parent="1" source="1aKh_xJxwndqi97yfnBL-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="1aKh_xJxwndqi97yfnBL-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1aKh_xJxwndqi97yfnBL-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Compute Cross Covariance Matrix&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;H = sum(a&lt;sub&gt;n&lt;/sub&gt;b&lt;sub&gt;n&lt;/sub&gt;&lt;sup&gt;T&lt;/sup&gt;p&lt;sub&gt;n&lt;/sub&gt;)&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="140" x="295" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="1aKh_xJxwndqi97yfnBL-17" edge="1" parent="1" source="1aKh_xJxwndqi97yfnBL-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="1aKh_xJxwndqi97yfnBL-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1aKh_xJxwndqi97yfnBL-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Compute SVD of H&lt;div&gt;&lt;br&gt;UDV&lt;sup&gt;T&lt;/sup&gt; = SVD(H)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="140" x="295" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="1aKh_xJxwndqi97yfnBL-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f7ed;strokeColor=#36393d;" value="Return Results&lt;br&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;R = UV&lt;sup&gt;T&lt;/sup&gt;&amp;nbsp;#rotation matrix&lt;/div&gt;&lt;div&gt;t = y&lt;sub&gt;0&lt;/sub&gt;-Rx&lt;sub&gt;0&lt;/sub&gt;&amp;nbsp;# translation&lt;/div&gt;&lt;div&gt;X_hat&lt;sub&gt;n&lt;/sub&gt; = Rx&lt;sub&gt;n&lt;/sub&gt;+t&lt;/div&gt;&lt;div&gt;&lt;sub&gt;&lt;br&gt;&lt;/sub&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="210" x="260" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="qeVJaRNQofmfoQh559LP-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 26px;&quot;&gt;ICP When Correspondencies are known&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="520" x="60" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="n7GqeQVvyZnlLH6WFwAp-3" parent="1" style="shape=ext;double=1;rounded=0;whiteSpace=wrap;html=1;align=center;" value="&lt;b&gt;Input&lt;/b&gt;&lt;div&gt;&lt;br&gt;X: input cloud&lt;div&gt;Y: template&lt;/div&gt;&lt;div&gt;C: correspondencies&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="120" x="130" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="n7GqeQVvyZnlLH6WFwAp-4" parent="1" style="shape=ext;double=1;rounded=0;whiteSpace=wrap;html=1;" value="Return:&lt;div&gt;R,t,X_hat&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="490" x="130" y="890" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="YP5NEWxCE7L8-y6h4Urp" name="Page-2">
+    <mxGraphModel dx="1362" dy="956" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="nJncB25Lu8FAar0GZiS0-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 26px;&quot;&gt;ICP When Correspondencies are Not Known&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="520" x="130" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="nJncB25Lu8FAar0GZiS0-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Firstly we have to roughlly align pointcloud then begin ICP" vertex="1">
+          <mxGeometry height="60" width="160" x="30" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="skZ--14-SCZ0wgEKcQYI-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffcd28;strokeColor=#d79b00;gradientColor=#ffa500;" value="Given Input:&lt;div&gt;Y: {y1,y2 , . ...yn}&lt;/div&gt;&lt;div&gt;X: {x1, x2, ....xn}&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="280" y="285" as="geometry" />
+        </mxCell>
+        <mxCell id="skZ--14-SCZ0wgEKcQYI-2" parent="1" style="shape=ext;double=1;rounded=0;whiteSpace=wrap;html=1;align=center;" value="&lt;b&gt;Input&lt;/b&gt;&lt;div&gt;&lt;br&gt;X: input cloud&lt;div&gt;Y: template&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="120" x="20" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="iFXdGg9ktjKsu9isDFMC-1" edge="1" parent="1" source="skZ--14-SCZ0wgEKcQYI-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="skZ--14-SCZ0wgEKcQYI-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="skZ--14-SCZ0wgEKcQYI-4" parent="1" style="shape=ext;double=1;rounded=0;whiteSpace=wrap;html=1;align=center;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Initialize&lt;/font&gt;&lt;div&gt;&lt;br&gt;X_hat: X&lt;div&gt;err = inf&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="110" x="285" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="skZ--14-SCZ0wgEKcQYI-6" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="iwcjrx5Ka1-_mp5pg31T-1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="230" y="620" as="sourcePoint" />
+            <mxPoint x="530" y="1030" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="skZ--14-SCZ0wgEKcQYI-7" connectable="0" parent="skZ--14-SCZ0wgEKcQYI-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="False" vertex="1">
+          <mxGeometry relative="1" x="-0.3482" y="-4" as="geometry">
+            <mxPoint x="-61" y="-24" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iFXdGg9ktjKsu9isDFMC-2" edge="1" parent="1" source="skZ--14-SCZ0wgEKcQYI-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="skZ--14-SCZ0wgEKcQYI-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="skZ--14-SCZ0wgEKcQYI-5" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="has_decreased(e)&amp;nbsp;&lt;div&gt;and&lt;/div&gt;&lt;div&gt;e&amp;gt;threshold&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="180" x="250" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="iFXdGg9ktjKsu9isDFMC-3" edge="1" parent="1" source="skZ--14-SCZ0wgEKcQYI-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="2fxbG7aUBBz8-hIK2L8w-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="skZ--14-SCZ0wgEKcQYI-8" parent="1" style="whiteSpace=wrap;html=1;" value="C = estimate_correspondance(X,Y)" vertex="1">
+          <mxGeometry height="50" width="200" x="240" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="iFXdGg9ktjKsu9isDFMC-4" edge="1" parent="1" source="2fxbG7aUBBz8-hIK2L8w-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="2fxbG7aUBBz8-hIK2L8w-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="2fxbG7aUBBz8-hIK2L8w-1" parent="1" style="whiteSpace=wrap;html=1;" value="R,t,X_hat = compute_tf(C)" vertex="1">
+          <mxGeometry height="40" width="200" x="240" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="iFXdGg9ktjKsu9isDFMC-5" edge="1" parent="1" source="2fxbG7aUBBz8-hIK2L8w-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="skZ--14-SCZ0wgEKcQYI-5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="340" y="980" />
+              <mxPoint x="140" y="980" />
+              <mxPoint x="140" y="620" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2fxbG7aUBBz8-hIK2L8w-2" parent="1" style="whiteSpace=wrap;html=1;" value="&lt;div&gt;e = calculate_err(X_hat,X)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="190" x="245" y="900" as="geometry" />
+        </mxCell>
+        <mxCell id="iFXdGg9ktjKsu9isDFMC-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="True" vertex="1">
+          <mxGeometry height="30" width="60" x="350" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="iwcjrx5Ka1-_mp5pg31T-1" parent="1" style="shape=ext;double=1;rounded=0;whiteSpace=wrap;html=1;" value="Return:&lt;div&gt;R,t,X_hat&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="150" x="450" y="1020" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
